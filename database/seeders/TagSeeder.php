@@ -10,11 +10,11 @@ class TagSeeder extends Seeder
     public function run(): void
     {
         $tags = [
-            '至急',
-            '要返信',
-            'クレーム',
-            '法人',
-            '確認済み',
+            '質問',
+            '要望',
+            '不具合報告',
+            'ご意見',
+            'その他',
         ];
 
         foreach ($tags as $name) {
