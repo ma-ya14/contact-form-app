@@ -8,6 +8,7 @@
         "php": "^8.1",
         "doctrine/dbal": "^3.5.1",
         "guzzlehttp/guzzle": "^7.2",
+        "laravel/fortify": "^1.19,<1.30",
         "laravel/framework": "^10.10",
         "laravel/sanctum": "^3.3",
         "laravel/tinker": "^2.8"
@@ -60,6 +61,8 @@
         "allow-plugins": {
             "pestphp/pest-plugin": true,
             "php-http/discovery": true
+        },
+        "policy": {
         }
     },
     "minimum-stability": "stable",
