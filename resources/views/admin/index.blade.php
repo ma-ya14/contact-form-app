@@ -127,7 +127,7 @@
                 <form action="/admin/tags" method="post" class="bg-[#f9f6f2] rounded px-4 py-4">
                     @csrf
                     <label class="block text-sm text-[#6b5744] mb-2" for="tag-name-input">タグ名</label>
-                    <input type="text" id="tag-name-input" name="name" placeholder="例: 新機能の要望"
+                    <input type="text" id="tag-name-input" name="name" value="{{ old('name') }}" placeholder="例: 新機能の要望"
                         class="w-full px-4 py-2 bg-white border border-[#ddd8d3] rounded text-gray-700 placeholder-[#c4bab0] focus:outline-none focus:border-amber-500" />
                     @error('name')
                         <div class="mt-2 text-sm text-red-600">{{ $message }}</div>
