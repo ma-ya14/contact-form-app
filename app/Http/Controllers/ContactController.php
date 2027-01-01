@@ -38,15 +38,25 @@ class ContactController extends Controller
      */
     public function store(StoreContactRequest $request): RedirectResponse
     {
+        $validated = $request->validated();
+
         // 「修正」ボタンが押されたら、入力値を保持したまま入力画面へ戻す
         if ($request->has('back')) {
             return redirect()
                 ->route('contacts.index')
-                ->withInput($request->validated());
+                ->withInput($validated);
         }
 
-        // 「送信」ボタンが押されたら、DBに保存してサンクス画面へ
-        Contact::create($request->validated());
+        // タグIDを取り出してから contacts テーブルに保存
+        $tagIds = $validated['tag_ids'] ?? [];
+        unset($validated['tag_ids']);
+
+        $contact = Contact::create($validated);
+
+        // タグが選択されていれば中間テーブル（contact_tag）に紐付け
+        if (! empty($tagIds)) {
+            $contact->tags()->attach($tagIds);
+        }
 
         return redirect()->route('contacts.thanks');
     }
