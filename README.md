@@ -9,7 +9,8 @@ Laravel 10.x / Laravel Sail を用いて作成した、お問い合わせフォ�
 - PHP 8.2
 - Laravel 10.x
 - MySQL 8.0
-- Nginx（Laravel Sail / Docker）
+- Laravel Sail（Docker）
+  ※仕様書の技術スタックに Nginx の記載あり／実装は Sail 標準構成（PHP内蔵サーバー）
 - Vite / Tailwind CSS ^3.4.0 / Alpine.js
 - Laravel Fortify（認証）
 - phpMyAdmin
