@@ -3,7 +3,7 @@
 Laravel 10.x / Laravel Sail を用いて作成した、お問い合わせフォーム・管理画面・タグ管理・CSVエクスポート・公開APIを備えたWebアプリケーションです。
 
 ## 作成者
-- （ここにまさ君の名前を記載）
+- 岸本 雅也
 
 ## 使用技術
 - PHP 8.2
@@ -14,9 +14,8 @@ Laravel 10.x / Laravel Sail を用いて作成した、お問い合わせフォ�
 - Laravel Fortify（認証）
 - phpMyAdmin
 - PHPUnit（Feature / Unit テスト）
+- Postman（API動作確認）
 - Laravel Pint（コード整形）
-
-## 機能一覧
 
 ### 基本要件
 - **お問い合わせフォーム（入力・確認・送信・サンクス）**
@@ -165,6 +164,13 @@ erDiagram
    - 管理者ログイン：`http://localhost/login`
    - 管理画面：`http://localhost/admin`
    - phpMyAdmin：`http://localhost:8080`
+
+## テスト・動作確認アカウント情報
+
+シーダー（`./vendor/bin/sail artisan migrate --seed`）を実行すると、以下の管理者アカウントが自動で作成されます。
+
+- メールアドレス：`test@example.com`
+- パスワード：`password`
 
 ## テスト実行方法
 
